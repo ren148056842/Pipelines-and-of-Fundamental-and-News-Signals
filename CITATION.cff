@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Code for: Leakage-Free Benchmarking of Deep Learning Stock-Selection Models on Chinese A-Shares"
+authors:
+  - family-names: "Ren"
+    given-names: "Xiaoping"
+    affiliation: "School of Mathematics and Statistics, Xi'an Jiaotong University"
+  - family-names: "Chen"
+    given-names: "Zhiping"
+    affiliation: "School of Mathematics and Statistics, Xi'an Jiaotong University"
+version: "v1.0"
+repository-code: "https://github.com/ren148056842/Pipelines-and-of-Fundamental-and-News-Signals"
+license: MIT

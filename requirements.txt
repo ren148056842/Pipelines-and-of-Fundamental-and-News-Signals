@@ -1,0 +1,13 @@
+# Qlib: the study used a fork reporting version 0.9.6.99; pyqlib from PyPI works for the data handlers
+pyqlib
+torch==2.7.0
+numpy==2.4.3
+pandas==2.3.3
+lightgbm
+xgboost
+catboost
+scipy
+statsmodels
+matplotlib
+tushare
+transformers

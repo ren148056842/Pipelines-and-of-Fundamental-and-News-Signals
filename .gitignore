@@ -1,0 +1,23 @@
+# data and outputs (not redistributed / too large)
+data/*
+!data/meta/
+data/meta/*
+!data/meta/*.txt
+results/
+results_p1/
+results_subset_bug/
+mlruns/
+logs/
+*.log
+*.pkl
+*.npy
+*.npz
+*.parquet
+*.h5
+# secrets
+.env
+*token*
+# python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

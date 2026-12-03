@@ -1,0 +1,26 @@
+{
+  "title": "Code for: Leakage-Free Benchmarking of Deep Learning Stock-Selection Models on Chinese A-Shares",
+  "upload_type": "software",
+  "description": "Code, leakage fixes, evaluation protocol, backtest and diagnostic scripts for the manuscript 'Leakage-Free Benchmarking of Deep Learning Stock-Selection Models on Chinese A-Shares: An Audit of Open-Source Pipelines and of Fundamental and News Signals'. Raw Tushare data are not included.",
+  "keywords": [
+    "stock selection",
+    "data leakage",
+    "benchmark",
+    "qlib",
+    "Chinese stock market",
+    "news sentiment"
+  ],
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Ren, Xiaoping",
+      "affiliation": "School of Mathematics and Statistics, Xi'an Jiaotong University"
+    },
+    {
+      "name": "Chen, Zhiping",
+      "affiliation": "School of Mathematics and Statistics, Xi'an Jiaotong University"
+    }
+  ],
+  "version": "v1.0",
+  "access_right": "open"
+}
